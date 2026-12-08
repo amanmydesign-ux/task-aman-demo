@@ -1,0 +1,6 @@
+{
+  "name": "Audit Working Paper Pro",
+  "description": "Browser-based statutory audit checklist and professional Word (.docx) working paper generator with infographic overview charts and structured compliance sections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
